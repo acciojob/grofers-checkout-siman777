@@ -5,7 +5,6 @@ document.body.appendChild(totalPriceButton);
 const groceryTable = document.querySelector("table");
 const totalRow = document.createElement("tr");
 const info = document.createElement("td");
-info.textContent="Total price of all items: ";
 const totalCell = document.createElement("td");
 totalRow.append(info,totalCell);
 groceryTable.appendChild(totalRow);
