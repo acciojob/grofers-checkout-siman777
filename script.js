@@ -18,7 +18,6 @@ priceCells.forEach((priceCell) => {
     const itemPrice = Number(priceCell.textContent.trim());
     totalPrice += itemPrice;
 });
-totalCell.textContent=totalPrice;
 
 const displayTotalPrice = (event) => {
   event.preventDefault();
