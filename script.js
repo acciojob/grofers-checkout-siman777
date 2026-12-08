@@ -11,13 +11,6 @@ totalRow.append(info,totalCell);
 groceryTable.appendChild(totalRow);
 
 
- const priceCells = groceryTable.querySelectorAll(".price");
-  let totalPrice = 0;
-
-priceCells.forEach((priceCell) => {
-    const itemPrice = Number(priceCell.textContent.trim());
-    totalPrice += itemPrice;
-});
 
 const displayTotalPrice = (event) => {
   event.preventDefault();
