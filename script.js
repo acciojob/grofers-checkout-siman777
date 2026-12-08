@@ -1,11 +1,25 @@
-const getSumBtn = document.createElement("button");
-getSumBtn.append("Get Total Price");
-document.body.appendChild(getSumBtn);
+const totalPriceButton = document.createElement("button");
+totalPriceButton.append("Get Total Price");
+document.body.appendChild(totalPriceButton);
 
-const getSum = () => {
-//Add your code here
-  
+const groceryTable = document.querySelector("table");
+const totalRow = document.createElement("tr");
+const totalCell = document.createElement("td");
+totalRow.append(totalCell);
+groceryTable.appendChild(totalRow);
+
+const displayTotalPrice = (event) => {
+  event.preventDefault();
+
+  const priceCells = groceryTable.querySelectorAll(".price");
+  let totalPrice = 0;
+
+  priceCells.forEach((priceCell) => {
+    const itemPrice = Number(priceCell.textContent.trim());
+    totalPrice += itemPrice;
+  });
+
+  totalCell.textContent = totalPrice;
 };
 
-getSumBtn.addEventListener("click", getSum);
-
+totalPriceButton.addEventListener("click", displayTotalPrice);
